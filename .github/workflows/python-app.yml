@@ -1,0 +1,15 @@
+# calculadora
+nun1 = int(input("Digite o primeiro número: "))
+nun2 = int(input("Digite o segundo número: "))
+operacao = input("digite a operacao: ")
+
+match operacao:
+    case "+":
+        res = nun1 + nun2
+    case "-":
+        res = nun1 - nun2
+    case "*":
+        res = nun1 * nun2
+    case "/":
+        res = nun1 / nun2
+print(f"resultado e igual a {res}")
